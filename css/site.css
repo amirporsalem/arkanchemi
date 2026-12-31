@@ -58,7 +58,7 @@ mark{background:linear-gradient(transparent 62%,#b9dca8 62%);color:#00563b}
 .soil{position:relative;padding:40px 0 10px;background:linear-gradient(#082a1e,#3f6141 170px,#3b2112 170px,#5a3120 300px,#3f2316)}
 .dirt{position:absolute;top:146px;inset-inline:0;height:56px;background:url(../assets/dirt.webp) repeat-x;background-size:auto 56px;z-index:2;pointer-events:none}
 .fg{grid-template-columns:1fr 360px 1fr}#plant{width:100%;max-width:360px;position:relative;z-index:1}.loc,.contact{padding-top:185px;position:relative;z-index:3}
-.map{position:relative;background:#2c4a38}.map img{width:100%;height:100%;object-fit:cover}.map span{position:absolute;top:50%;left:50%;transform:translate(-50%,-100%);background:#fff;color:#00563b;font-weight:800;font-size:13px;padding:2px 12px;border-radius:20px;white-space:nowrap}.map small{position:absolute;bottom:2px;left:6px;font-size:9px}
+.map span{display:flex;align-items:center;gap:4px;position:absolute;top:50%;left:50%;transform:translate(-50%,-100%);background:#fff;color:#00563b;font-weight:800;font-size:13px;padding:2px 12px;border-radius:20px;white-space:nowrap}
 .copy{font-size:11px;opacity:.65;border:0;padding:0;margin-top:20px}
 @media(max-width:860px){.hist,.fg,#about .two{grid-template-columns:minmax(0,1fr)}#about .two{gap:32px}#stage{position:relative;top:0}.loc,.contact{padding-top:0}#hinfo{min-height:480px}#chart text{font-size:32px}.ai.sub{margin-inline-start:12px}}
 #plant{margin:0 auto;align-self:start}
@@ -73,3 +73,4 @@ mark{background:linear-gradient(transparent 62%,#b9dca8 62%);color:#00563b}
 @supports not selector(::-webkit-scrollbar){.desc{scrollbar-width:thin;scrollbar-color:#9be37f80 transparent}}
 @media(max-width:860px){.contact{gap:12px}#chart{overflow-x:auto}#chart svg{min-width:640px}#chart text{font-size:21px}#chart .lb{font-size:17px}}
 #achievements{padding-bottom:12px}
+#chart g:nth-of-type(3) text:not(.lb){transform:translate(34px,-8px)}
